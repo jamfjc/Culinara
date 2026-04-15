@@ -1,0 +1,8 @@
+Line 1: SUCCESS - ADD flour 800
+Line 2: SUCCESS - ADD sugar 400
+Line 3: SUCCESS - ADD butter 250
+Line 4: SUCCESS - ADD chocolate 200
+Line 5: ERROR - Cannot use 8 of 'eggs', only 6 available
+Line 6: SUCCESS - ADD cheese 50
+Line 7: SUCCESS - ADD bread 5
+Line 8: ERROR - Unknown command 'REMOVE'
